@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-060546-BB30-InitialMaximumLengthsOfPrimeChains",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f3f32a3a2cbc43a0e4445d0b21e976028b2a4137a0bfa41a8fea85e341fd9192",
+      "source": {
+        "revision": "e813f2bea11cadf0a01164db2c6f12f922b22bd5",
+        "path": "README.md",
+        "sha256": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe",
+        "authors": [
+          "Esteban Crespi de Valldaura"
+        ],
+        "locator": "Initial terms and definition, lines 2 and 3",
+        "prior_credit": "Esteban Crespi de Valldaura, OEIS A181437, revision thirty five. The starting primes and the bound on successive gap changes follow the entry and its search rule."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $b=1,\\ldots,13$, prove that the maximum admissible lengths are $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$, respectively. Each value must be attained and bound every admissible length for its parameter.",
+          "title": "Initial maximum lengths of prime chains",
+          "value": "Verify both attainment and optimality for all thirteen tabulated bounds."
+        },
+        "zh": {
+          "statement": "按 $b=1,\\ldots,13$ 的顺序，证明合法序列的最大长度依次为 $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$。每个数都必须可以达到，并且是相应参数下所有合法序列长度的上界。",
+          "title": "素数列最大长度的前十三项",
+          "value": "逐项检验十三个差分界下的可达性与最优性。"
+        }
+      }
+    }
+  }
 }
