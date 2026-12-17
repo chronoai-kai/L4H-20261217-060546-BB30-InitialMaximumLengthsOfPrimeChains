@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero gives four at bound one and index twelve gives 2964603 at thirteen.",
+      "clause": "table",
+      "conclusion": "All thirteen constants match the ordered values including each repeated pair. All thirteen exact optima require witnesses and upper bounds beyond the definition.",
+      "definitions": "All thirteen constants match the ordered values including each repeated pair.",
+      "dependencies": "Natural primality and finite list operations suffice to state the clause. All indexed accesses are within the length guards.",
+      "hypotheses": "All selected entries must be prime and strictly increasing from two and three. Both gap change inequalities apply to every triple.",
+      "nonvacuity": "Two and three form an admissible pair at every allowed bound. Appending five and seven changes the gaps by one and zero.",
+      "quantifiers": "Each index below thirteen specifies a witness and bounds every admissible list.",
+      "scope_and_credit": "Revision thirty five of the cited sequence supplies this claim at Initial terms and definition, lines 2 and 3. The recursive rule confirms both signs of the difference bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero gives four at bound one and index twelve gives 2964603 at thirteen.",
+      "clause": "start",
+      "conclusion": "Decomposition into two cons cells fixes the first entries while permitting any tail. All thirteen exact optima require witnesses and upper bounds beyond the definition.",
+      "definitions": "Decomposition into two cons cells fixes the first entries while permitting any tail.",
+      "dependencies": "Natural primality and finite list operations suffice to state the clause. All indexed accesses are within the length guards.",
+      "hypotheses": "All selected entries must be prime and strictly increasing from two and three. Both gap change inequalities apply to every triple.",
+      "nonvacuity": "Two and three form an admissible pair at every allowed bound. Appending five and seven changes the gaps by one and zero.",
+      "quantifiers": "Each index below thirteen specifies a witness and bounds every admissible list.",
+      "scope_and_credit": "Revision thirty five of the cited sequence supplies this claim at Initial terms and definition, lines 2 and 3. The recursive rule confirms both signs of the difference bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero gives four at bound one and index twelve gives 2964603 at thirteen.",
+      "clause": "prime",
+      "conclusion": "Membership forces primality at each position including both initial entries. All thirteen exact optima require witnesses and upper bounds beyond the definition.",
+      "definitions": "Membership forces primality at each position including both initial entries.",
+      "dependencies": "Natural primality and finite list operations suffice to state the clause. All indexed accesses are within the length guards.",
+      "hypotheses": "All selected entries must be prime and strictly increasing from two and three. Both gap change inequalities apply to every triple.",
+      "nonvacuity": "Two and three form an admissible pair at every allowed bound. Appending five and seven changes the gaps by one and zero.",
+      "quantifiers": "Each index below thirteen specifies a witness and bounds every admissible list.",
+      "scope_and_credit": "Revision thirty five of the cited sequence supplies this claim at Initial terms and definition, lines 2 and 3. The recursive rule confirms both signs of the difference bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero gives four at bound one and index twelve gives 2964603 at thirteen.",
+      "clause": "length",
+      "conclusion": "Ordinary list length counts both starting primes and every later selection. All thirteen exact optima require witnesses and upper bounds beyond the definition.",
+      "definitions": "Ordinary list length counts both starting primes and every later selection.",
+      "dependencies": "Natural primality and finite list operations suffice to state the clause. All indexed accesses are within the length guards.",
+      "hypotheses": "All selected entries must be prime and strictly increasing from two and three. Both gap change inequalities apply to every triple.",
+      "nonvacuity": "Two and three form an admissible pair at every allowed bound. Appending five and seven changes the gaps by one and zero.",
+      "quantifiers": "Each index below thirteen specifies a witness and bounds every admissible list.",
+      "scope_and_credit": "Revision thirty five of the cited sequence supplies this claim at Initial terms and definition, lines 2 and 3. The recursive rule confirms both signs of the difference bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero gives four at bound one and index twelve gives 2964603 at thirteen.",
+      "clause": "witness",
+      "conclusion": "The length predicate supplies an actual list attaining the indexed value. All thirteen exact optima require witnesses and upper bounds beyond the definition.",
+      "definitions": "The length predicate supplies an actual list attaining the indexed value.",
+      "dependencies": "Natural primality and finite list operations suffice to state the clause. All indexed accesses are within the length guards.",
+      "hypotheses": "All selected entries must be prime and strictly increasing from two and three. Both gap change inequalities apply to every triple.",
+      "nonvacuity": "Two and three form an admissible pair at every allowed bound. Appending five and seven changes the gaps by one and zero.",
+      "quantifiers": "Each index below thirteen specifies a witness and bounds every admissible list.",
+      "scope_and_credit": "Revision thirty five of the cited sequence supplies this claim at Initial terms and definition, lines 2 and 3. The recursive rule confirms both signs of the difference bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero gives four at bound one and index twelve gives 2964603 at thirteen.",
+      "clause": "difference",
+      "conclusion": "Two opposite sum inequalities encode both signs without natural subtraction. All thirteen exact optima require witnesses and upper bounds beyond the definition.",
+      "definitions": "Two opposite sum inequalities encode both signs without natural subtraction.",
+      "dependencies": "Natural primality and finite list operations suffice to state the clause. All indexed accesses are within the length guards.",
+      "hypotheses": "All selected entries must be prime and strictly increasing from two and three. Both gap change inequalities apply to every triple.",
+      "nonvacuity": "Two and three form an admissible pair at every allowed bound. Appending five and seven changes the gaps by one and zero.",
+      "quantifiers": "Each index below thirteen specifies a witness and bounds every admissible list.",
+      "scope_and_credit": "Revision thirty five of the cited sequence supplies this claim at Initial terms and definition, lines 2 and 3. The recursive rule confirms both signs of the difference bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero gives four at bound one and index twelve gives 2964603 at thirteen.",
+      "clause": "increasing",
+      "conclusion": "The successor guard compares every consecutive pair with strict inequality. All thirteen exact optima require witnesses and upper bounds beyond the definition.",
+      "definitions": "The successor guard compares every consecutive pair with strict inequality.",
+      "dependencies": "Natural primality and finite list operations suffice to state the clause. All indexed accesses are within the length guards.",
+      "hypotheses": "All selected entries must be prime and strictly increasing from two and three. Both gap change inequalities apply to every triple.",
+      "nonvacuity": "Two and three form an admissible pair at every allowed bound. Appending five and seven changes the gaps by one and zero.",
+      "quantifiers": "Each index below thirteen specifies a witness and bounds every admissible list.",
+      "scope_and_credit": "Revision thirty five of the cited sequence supplies this claim at Initial terms and definition, lines 2 and 3. The recursive rule confirms both signs of the difference bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eb47bf099478dd8cc953c45f2a17de06f4d7f9ec2fa688c7de8cbb190c53574a",
+  "repository": "lean4human/L4H-20261217-060546-BB30-InitialMaximumLengthsOfPrimeChains",
+  "reviewer_operation": "site-review-UGD580thRir66uBkcJZP6TH9djgcUMcQPZvoKDOzuSs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines two and three give thirteen values in order. The Lean guard selects indices zero through twelve. The shift to positive bounds and both the existence and universal comparison agree with the table. The chain predicate guards each access and permits skipping primes. Both signs are enforced. The bilingual statements, source and titles agree with the checked manuscript.",
+  "source_digest": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe",
+  "target_id": "proposition"
+}

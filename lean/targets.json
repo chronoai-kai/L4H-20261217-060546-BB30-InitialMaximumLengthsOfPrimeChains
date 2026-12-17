@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f3f32a3a2cbc43a0e4445d0b21e976028b2a4137a0bfa41a8fea85e341fd9192",
-      "source": {
-        "revision": "e813f2bea11cadf0a01164db2c6f12f922b22bd5",
-        "path": "README.md",
-        "sha256": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe",
-        "authors": [
-          "Esteban Crespi de Valldaura"
-        ],
-        "locator": "Initial terms and definition, lines 2 and 3",
-        "prior_credit": "Esteban Crespi de Valldaura, OEIS A181437, revision thirty five. The starting primes and the bound on successive gap changes follow the entry and its search rule."
-      },
       "reading": {
         "en": {
           "statement": "For $b=1,\\ldots,13$, prove that the maximum admissible lengths are $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$, respectively. Each value must be attained and bound every admissible length for its parameter.",
@@ -35,7 +23,43 @@
           "title": "素数列最大长度的前十三项",
           "value": "逐项检验十三个差分界下的可达性与最优性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Index zero represents bound one, and index twelve represents bound thirteen. At bound one the only extension of the first pair is five, then seven, and nine is composite.",
+        "correspondence": {
+          "conclusion": "For $b=1,\\ldots,13$, prove that the maximum admissible lengths are $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$, respectively. Each value must be attained and bound every admissible length for its parameter.",
+          "correspondence": "The index guard covers exactly the thirteen entries. The first conjunct asks for a list of the specified length and the second compares every valid list with that entry.",
+          "definitions": "The two sum comparisons bound both signs of the second difference without truncated subtraction. Only consecutive positions in the selected list are tested. A list attaining a length supplies its witness.",
+          "hypotheses": "For a positive integer $b$, call a finite list $p_0,\\ldots,p_{t-1}$ admissible if it consists of strictly increasing primes, begins with $2,3$ and satisfies $|p_{i+2}+p_i-2p_{i+1}|\\le b$ for every $0\\le i<t-2$. Primes may be skipped. Length counts both starting terms.",
+          "reviewer": "site-review-UGD580thRir66uBkcJZP6TH9djgcUMcQPZvoKDOzuSs",
+          "scope": "Initial terms and definition, lines 2 and 3",
+          "source_statement": "For $b=1,\\ldots,13$, prove that the maximum admissible lengths are $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$, respectively. Each value must be attained and bound every admissible length for its parameter."
+        },
+        "dependencies": "Primality, finite lists and natural number inequalities. Each list access by index has a strict length guard.",
+        "domains": "Finite lists of natural primes with a fixed pair of initial values. Indices and the gap change bound are natural numbers.",
+        "evidence": {
+          "audit_sha256": "d3612fbd58032cee959c38abbf032654169ef2701f105ed195f9a336c18acaa9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "eb47bf099478dd8cc953c45f2a17de06f4d7f9ec2fa688c7de8cbb190c53574a"
+        },
+        "nonvacuity": "The two starting primes form a legal list for every positive bound. The list of two, three, five and seven also works for every such bound.",
+        "preparer": "site-publication-e813f2bea11cadf0a01164db2c6f12f922b22bd5",
+        "reviewer": "site-review-UGD580thRir66uBkcJZP6TH9djgcUMcQPZvoKDOzuSs",
+        "source_sha256": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe",
+        "target_digest": "f3f32a3a2cbc43a0e4445d0b21e976028b2a4137a0bfa41a8fea85e341fd9192"
+      },
+      "source": {
+        "authors": [
+          "Esteban Crespi de Valldaura"
+        ],
+        "locator": "Initial terms and definition, lines 2 and 3",
+        "path": "README.md",
+        "prior_credit": "Esteban Crespi de Valldaura, OEIS A181437, revision thirty five. The starting primes and the bound on successive gap changes follow the entry and its search rule.",
+        "revision": "e813f2bea11cadf0a01164db2c6f12f922b22bd5",
+        "sha256": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe"
+      },
+      "state": "ready",
+      "target_digest": "f3f32a3a2cbc43a0e4445d0b21e976028b2a4137a0bfa41a8fea85e341fd9192"
     }
   }
 }
