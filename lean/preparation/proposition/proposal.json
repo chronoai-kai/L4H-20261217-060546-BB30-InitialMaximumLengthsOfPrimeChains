@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "4,57,57,421,421,1860,1860,24661,24661,380028,380028,2964603,2964603",
+      "id": "table",
+      "lean_fragment": "[4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "starting with 2, 3",
+      "id": "start",
+      "lean_fragment": "xs = 2 :: 3 :: tail",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "primes",
+      "id": "prime",
+      "lean_fragment": "Nat.Prime p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "longest",
+      "id": "length",
+      "lean_fragment": "xs.length ≤ maxima181437.getD i 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Size",
+      "id": "witness",
+      "lean_fragment": "length181437 (i+1) (maxima181437.getD i 0)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "second-order differences bounded by n",
+      "id": "difference",
+      "lean_fragment": "2 * xs.getD (i+1) 0 ≤ xs.getD (i+2) 0 + xs.getD i 0 + b",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "increasing sequence",
+      "id": "increasing",
+      "lean_fragment": "xs.getD i 0 < xs.getD (i+1) 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-e813f2bea11cadf0a01164db2c6f12f922b22bd5",
+  "reading": {
+    "en": {
+      "contribution": "Verify both attainment and optimality for all thirteen tabulated bounds.",
+      "credit": "Esteban Crespi de Valldaura, OEIS A181437, revision thirty five. The starting primes and the bound on successive gap changes follow the entry and its search rule.",
+      "motivation": "A search can exhibit a long chain without excluding every longer one.",
+      "statement": "For $b=1,\\ldots,13$, prove that the maximum admissible lengths are $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$, respectively. Each value must be attained and bound every admissible length for its parameter.",
+      "title": "Initial maximum lengths of prime chains"
+    },
+    "zh": {
+      "contribution": "逐项检验十三个差分界下的可达性与最优性。",
+      "credit": "Esteban Crespi de Valldaura 所撰的整数数列在线百科全书 A181437 第三十五版。起始素数和相邻间距变化的限制取自条目及其搜索规则。",
+      "motivation": "找到一条长序列之后还须排除所有更长的序列。",
+      "statement": "按 $b=1,\\ldots,13$ 的顺序，证明合法序列的最大长度依次为 $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$。每个数都必须可以达到，并且是相应参数下所有合法序列长度的上界。",
+      "title": "素数列最大长度的前十三项"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-060546-BB30-InitialMaximumLengthsOfPrimeChains",
+  "review_scope": {
+    "boundary_cases": "Index zero represents bound one, and index twelve represents bound thirteen. At bound one the only extension of the first pair is five, then seven, and nine is composite.",
+    "correspondence": {
+      "conclusion": "For $b=1,\\ldots,13$, prove that the maximum admissible lengths are $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$, respectively. Each value must be attained and bound every admissible length for its parameter.",
+      "correspondence": "The index guard covers exactly the thirteen entries. The first conjunct asks for a list of the specified length and the second compares every valid list with that entry.",
+      "definitions": "The two sum comparisons bound both signs of the second difference without truncated subtraction. Only consecutive positions in the selected list are tested. A list attaining a length supplies its witness.",
+      "hypotheses": "For a positive integer $b$, call a finite list $p_0,\\ldots,p_{t-1}$ admissible if it consists of strictly increasing primes, begins with $2,3$ and satisfies $|p_{i+2}+p_i-2p_{i+1}|\\le b$ for every $0\\le i<t-2$. Primes may be skipped. Length counts both starting terms.",
+      "reviewer": "site-review-UGD580thRir66uBkcJZP6TH9djgcUMcQPZvoKDOzuSs",
+      "scope": "Initial terms and definition, lines 2 and 3",
+      "source_statement": "For $b=1,\\ldots,13$, prove that the maximum admissible lengths are $4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603$, respectively. Each value must be attained and bound every admissible length for its parameter."
+    },
+    "dependencies": "Primality, finite lists and natural number inequalities. Each list access by index has a strict length guard.",
+    "domains": "Finite lists of natural primes with a fixed pair of initial values. Indices and the gap change bound are natural numbers.",
+    "nonvacuity": "The two starting primes form a legal list for every positive bound. The list of two, three, five and seven also works for every such bound.",
+    "preparer": "site-publication-e813f2bea11cadf0a01164db2c6f12f922b22bd5",
+    "reviewer": "site-review-UGD580thRir66uBkcJZP6TH9djgcUMcQPZvoKDOzuSs",
+    "source_sha256": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe",
+    "target_digest": "f3f32a3a2cbc43a0e4445d0b21e976028b2a4137a0bfa41a8fea85e341fd9192"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Esteban Crespi de Valldaura"
+    ],
+    "locator": "Initial terms and definition, lines 2 and 3",
+    "path": "README.md",
+    "prior_credit": "Esteban Crespi de Valldaura, OEIS A181437, revision thirty five. The starting primes and the bound on successive gap changes follow the entry and its search rule.",
+    "revision": "e813f2bea11cadf0a01164db2c6f12f922b22bd5",
+    "sha256": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe"
+  },
+  "source_digest": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe",
+  "sources": {
+    "README.md": {
+      "sha256": "ecb7c7c8ca492cd6fc530896604584a98b7124aacc900618e4ccb64c50762dfe"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\nimport Mathlib.Data.List.Basic\n\ndef chain181437 (b : ℕ) (xs : List ℕ) : Prop :=\n  (∃ tail, xs = 2 :: 3 :: tail) ∧\n  (∀ p ∈ xs, Nat.Prime p) ∧\n  (∀ i : ℕ, i+1 < xs.length → xs.getD i 0 < xs.getD (i+1) 0) ∧\n  ∀ i : ℕ, i+2 < xs.length →\n    xs.getD (i+2) 0 + xs.getD i 0 ≤ 2 * xs.getD (i+1) 0 + b ∧\n    2 * xs.getD (i+1) 0 ≤ xs.getD (i+2) 0 + xs.getD i 0 + b\n\ndef length181437 (b t : ℕ) : Prop :=\n  ∃ xs, chain181437 b xs ∧ xs.length = t\n\ndef maxima181437 : List ℕ := [4, 57, 57, 421, 421, 1860, 1860, 24661, 24661, 380028, 380028, 2964603, 2964603]\n\ndef wishpool_target_prop : Prop :=\n  ∀ i : ℕ, i < 13 →\n    length181437 (i+1) (maxima181437.getD i 0) ∧\n    ∀ xs, chain181437 (i+1) xs → xs.length ≤ maxima181437.getD i 0\n",
+    "state": "preparing",
+    "target_digest": "f3f32a3a2cbc43a0e4445d0b21e976028b2a4137a0bfa41a8fea85e341fd9192"
+  },
+  "target_id": "proposition"
+}
